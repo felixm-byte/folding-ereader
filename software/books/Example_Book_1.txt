@@ -1,0 +1,2025 @@
+Get even more from the Folger
+You can get your own copy of this text to keep. Purchase a full copy
+to get the text, plus explanatory notes, illustrations, and more.
+ Buy a copy
+Folger Shakespeare Library
+https://shakespeare.folger.edu/ 
+Front
+Matter
+From the Director of the Folger Shakespeare
+Library
+Textual Introduction
+Synopsis
+Characters in the Play
+ACT 1
+Scene 1
+Scene 2
+Scene 3
+Scene 4
+Scene 5
+Scene 6
+Scene 7
+ACT 2
+Scene 1
+Scene 2
+Scene 3
+Scene 4
+ACT 3
+Scene 1
+Scene 2
+Scene 3
+Scene 4
+Scene 5
+Scene 6
+ACT 4
+Scene 1
+Scene 2
+Scene 3
+ACT 5
+Scene 1
+Scene 2
+Scene 3
+Scene 4
+Scene 5
+Scene 6
+Scene 7
+Scene 8
+Contents 
+ 
+Michael Witmore
+Director, Folger Shakespeare Library
+It is hard to imagine a world without Shakespeare. Since their
+composition four hundred years ago, Shakespeare's plays and poems
+have traveled the globe, inviting those who see and read his works to
+make them their own.
+Readers of the New Folger Editions are part of this ongoing process
+of "taking up Shakespeare," finding our own thoughts and feelings
+in language that strikes us as old or unusual and, for that very reason,
+new. We still struggle to keep up with a writer who could think a
+mile a minute, whose words paint pictures that shift like clouds.
+These expertly edited texts are presented to the public as a resource
+for study, artistic adaptation, and enjoyment. By making the classic
+texts of the New Folger Editions available in electronic form as The
+Folger Shakespeare (formerly Folger Digital Texts), we place a
+trusted resource in the hands of anyone who wants them.
+The New Folger Editions of Shakespeare's plays, which are the basis
+for the texts realized here in digital form, are special because of their
+origin. The Folger Shakespeare Library in Washington, DC, is the
+single greatest documentary source of Shakespeare's works. An
+unparalleled collection of early modern books, manuscripts, and
+artwork connected to Shakespeare, the Folger's holdings have been
+consulted extensively in the preparation of these texts. The Editions
+also reflect the expertise gained through the regular performance of
+Shakespeare's works in the Folger's Elizabethan Theatre.
+I want to express my deep thanks to editors Barbara Mowat and Paul
+Werstine for creating these indispensable editions of Shakespeare's
+works, which incorporate the best of textual scholarship with a
+richness of commentary that is both inspired and engaging. Readers
+who want to know more about Shakespeare and his plays can follow
+the paths these distinguished scholars have tread by visiting the
+Folger either in-person or online, where a range of physical and
+digital resources exists to supplement the material in these texts. I
+commend to you these words, and hope that they inspire.
+From the Director of the Folger Shakespeare
+Library 
+Until now, with the release of The Folger Shakespeare (formerly
+Folger Digital Texts), readers in search of a free online text of
+Shakespeare's plays had to be content primarily with using the
+Moby(tm) Text, which reproduces a late-nineteenth century version of
+the plays. What is the difference? Many ordinary readers assume that
+there is a single text for the plays: what Shakespeare wrote. But
+Shakespeare's plays were not published the way modern novels or
+plays are published today: as a single, authoritative text. In some
+cases, the plays have come down to us in multiple published
+versions, represented by various Quartos (Qq) and by the great
+collection put together by his colleagues in 1623, called the First
+Folio (F). There are, for example, three very different versions of
+Hamlet, two of King Lear, Henry V, Romeo and Juliet, and others.
+Editors choose which version to use as their base text, and then
+amend that text with words, lines or speech prefixes from the other
+versions that, in their judgment, make for a better or more accurate
+text.
+Other editorial decisions involve choices about whether an
+unfamiliar word could be understood in light of other writings of the
+period or whether it should be changed; decisions about words that
+made it into Shakespeare's text by accident through four hundred
+years of printings and misprinting; and even decisions based on
+cultural preference and taste. When the Moby(tm) Text was created,
+for example, it was deemed "improper" and "indecent" for Miranda
+to chastise Caliban for having attempted to rape her. (See The
+Tempest, 1.2: "Abhorred slave,/Which any print of goodness wilt not
+take,/Being capable of all ill! I pitied thee..."). All Shakespeare
+editors at the time took the speech away from her and gave it to her
+father, Prospero.
+The editors of the Moby(tm) Shakespeare produced their text long
+before scholars fully understood the proper grounds on which to
+make the thousands of decisions that Shakespeare editors face. The
+Folger Library Shakespeare Editions, on which the Folger
+Shakespeare texts depend, make this editorial process as nearly
+transparent as is possible, in contrast to older texts, like the Moby(tm),
+which hide editorial interventions. The reader of the Folger
+Shakespeare knows where the text has been altered because editorial
+interventions are signaled by square brackets (for example, from
+Othello: " If she in chains of magic were not bound, "), half-square
+brackets (for example, from Henry V: "With blood  and sword and
+fire to win your right,"), or angle brackets (for example, from
+Textual Introduction
+By Barbara Mowat and Paul Werstine
+ 
+Hamlet: "O farewell, honest soldier.  Who hath relieved/you?"). At
+any point in the text, you can hover your cursor over a bracket for
+more information.
+Because the Folger Shakespeare texts are edited in accord with
+twenty-first century knowledge about Shakespeare's texts, the Folger
+here provides them to readers, scholars, teachers, actors, directors,
+and students, free of charge, confident of their quality as texts of the
+plays and pleased to be able to make this contribution to the study
+and enjoyment of Shakespeare.
+ 
+Macbeth, set primarily in Scotland, mixes witchcraft, prophecy, and
+murder. Three "Weird Sisters" appear to Macbeth and his comrade
+Banquo after a battle and prophesy that Macbeth will be king and
+that the descendants of Banquo will also reign. When Macbeth
+arrives at his castle, he and Lady Macbeth plot to assassinate King
+Duncan, soon to be their guest, so that Macbeth can become king.
+After Macbeth murders Duncan, the king's two sons flee, and
+Macbeth is crowned. Fearing that Banquo's descendants will,
+according to the Weird Sisters' predictions, take over the kingdom,
+Macbeth has Banquo killed. At a royal banquet that evening,
+Macbeth sees Banquo's ghost appear covered in blood. Macbeth
+determines to consult the Weird Sisters again. They comfort him
+with ambiguous promises.
+Another nobleman, Macduff, rides to England to join Duncan's older
+son, Malcolm. Macbeth has Macduff's wife and children murdered.
+Malcolm and Macduff lead an army against Macbeth, as Lady
+Macbeth goes mad and commits suicide.
+Macbeth confronts Malcolm's army, trusting in the Weird Sisters'
+comforting promises. He learns that the promises are tricks, but
+continues to fight. Macduff kills Macbeth and Malcolm becomes
+Scotland's king.
+Synopsis 
+Three Witches, the Weird Sisters
+DUNCAN, king of Scotland
+MALCOLM, his elder son
+DONALBAIN, Duncan's younger son
+MACBETH, thane of Glamis
+LADY MACBETH
+SEYTON, attendant to Macbeth
+Three Murderers in Macbeth's service
+A Porter
+BANQUO, commander, with Macbeth, of Duncan's army
+FLEANCE, his son
+MACDUFF, a Scottish noble
+LADY MACDUFF
+Their son
+SIWARD, commander of the English forces
+YOUNG SIWARD, Siward's son
+A Captain in Duncan's army
+An Old Man
+A Doctor at the English court
+HECATE
+Apparitions: an Armed Head, a Bloody Child, a Crowned Child,
+ and eight nonspeaking kings
+Three Messengers, Three Servants, a Lord, a Soldier
+Attendants, a Sewer, Servants, Lords, Thanes, Soldiers (all
+nonspeaking)
+Characters in the Play
+both attending upon Lady MacbethA Doctor
+A Gentlewoman
+Scottish Nobles
+LENNOX
+ROSS
+ANGUS
+MENTEITH
+CAITHNESS
+ 
+FIRST WITCH
+SECOND WITCH
+THIRD WITCH
+FIRST WITCH
+SECOND WITCH
+THIRD WITCH
+FIRST WITCH
+SECOND WITCH
+THIRD WITCH
+ALL
+They exit.
+Thunder and Lightning. Enter three Witches.
+ 
+ When shall we three meet again?
+ In thunder, lightning, or in rain?
+ 
+ When the hurly-burly's done,
+ When the battle's lost and won.
+ 
+ That will be ere the set of sun.
+ 
+ Where the place?
+   Upon the heath.
+ 
+ There to meet with Macbeth.
+  I come, Graymalkin.
+  Paddock calls.
+  Anon.
+ 
+ Fair is foul, and foul is fair;
+ Hover through the fog and filthy air.
+7
+ACT 1
+Scene 1
+FTLN 0001
+FTLN 0002
+FTLN 0003
+FTLN 0004
+FTLN 0005 5
+FTLN 0006
+FTLN 0007
+FTLN 0008
+FTLN 0009
+FTLN 0010 10
+FTLN 0011
+FTLN 0012
+FTLN 0013 
+9 Macbeth ACT 1. SC. 2
+DUNCAN
+MALCOLM
+CAPTAIN
+DUNCAN
+CAPTAIN
+Alarum within. Enter King Duncan,  Malcolm,
+Donalbain, Lennox, with Attendants, meeting a bleeding
+Captain.
+ 
+ What bloody man is that? He can report,
+ As seemeth by his plight, of the revolt
+ The newest state.
+   This is the sergeant
+ Who, like a good and hardy soldier, fought
+ 'Gainst my captivity.--Hail, brave friend!
+ Say to the King the knowledge of the broil
+ As thou didst leave it.
+  Doubtful it stood,
+ As two spent swimmers that do cling together
+ And choke their art. The merciless Macdonwald
+ (Worthy to be a rebel, for to that
+ The multiplying villainies of nature
+ Do swarm upon him) from the Western Isles
+ Of kerns and gallowglasses  is supplied;
+ And Fortune, on his damned quarrel  smiling,
+ Showed like a rebel's whore. But all's too weak;
+ For brave Macbeth (well he deserves that name),
+ Disdaining Fortune, with his brandished steel,
+ Which smoked with bloody execution,
+ Like Valor's minion, carved out his passage
+ Till he faced the slave;
+ Which ne'er shook hands, nor bade farewell to him,
+ Till he unseamed him from the nave to th' chops,
+ And fixed his head upon our battlements.
+ 
+ O valiant cousin, worthy gentleman!
+ 
+ As whence the sun 'gins his reflection
+ Shipwracking storms and direful thunders break,
+Scene 2
+FTLN 0014
+FTLN 0015
+FTLN 0016
+FTLN 0017
+FTLN 0018 5
+FTLN 0019
+FTLN 0020
+FTLN 0021
+FTLN 0022
+FTLN 0023 10
+FTLN 0024
+FTLN 0025
+FTLN 0026
+FTLN 0027
+FTLN 0028 15
+FTLN 0029
+FTLN 0030
+FTLN 0031
+FTLN 0032
+FTLN 0033 20
+FTLN 0034
+FTLN 0035
+FTLN 0036
+FTLN 0037
+FTLN 0038 25
+FTLN 0039
+FTLN 0040
+FTLN 0041
+ 
+11 Macbeth ACT 1. SC. 2
+DUNCAN
+CAPTAIN
+DUNCAN
+The Captain is led off by Attendants.
+MALCOLM
+LENNOX
+ROSS
+DUNCAN
+ROSS
+ So from that spring whence comfort seemed to
+ come
+ Discomfort swells. Mark, King of Scotland, mark:
+ No sooner justice had, with valor armed,
+ Compelled these skipping kerns to trust their heels,
+ But the Norweyan lord, surveying vantage,
+ With furbished arms and new supplies of men,
+ Began a fresh assault.
+ 
+ Dismayed not this our captains, Macbeth and
+ Banquo?
+ 
+ Yes, as sparrows eagles, or the hare the lion.
+ If I say sooth, I must report they were
+ As cannons overcharged with double cracks,
+ So they doubly redoubled strokes upon the foe.
+ Except they meant to bathe in reeking wounds
+ Or memorize another Golgotha,
+ I cannot tell--
+ But I am faint. My gashes cry for help.
+ 
+ So well thy words become thee as thy wounds:
+ They smack of honor both.--Go, get him surgeons.
+Enter Ross and Angus.
+ Who comes here?
+   The worthy Thane of Ross.
+ 
+ What a haste looks through his eyes!
+ So should he look that seems to speak things
+ strange.
+  God save the King.
+  Whence cam'st thou, worthy thane?
+  From Fife, great king,
+ Where the Norweyan banners flout the sky
+FTLN 0042
+FTLN 0043 30
+FTLN 0044
+FTLN 0045
+FTLN 0046
+FTLN 0047
+FTLN 0048 35
+FTLN 0049
+FTLN 0050
+FTLN 0051
+FTLN 0052
+FTLN 0053 40
+FTLN 0054
+FTLN 0055
+FTLN 0056
+FTLN 0057
+FTLN 0058 45
+FTLN 0059
+FTLN 0060
+FTLN 0061
+FTLN 0062
+FTLN 0063 50
+FTLN 0064
+FTLN 0065
+FTLN 0066
+FTLN 0067
+FTLN 0068 55
+FTLN 0069
+FTLN 0070 
+13 Macbeth ACT 1. SC. 3
+DUNCAN
+ROSS
+DUNCAN
+ROSS
+DUNCAN
+They exit.
+FIRST WITCH
+SECOND WITCH
+THIRD WITCH
+FIRST WITCH
+ And fan our people cold.
+ Norway himself, with terrible numbers,
+ Assisted by that most disloyal traitor,
+ The Thane of Cawdor, began a dismal conflict,
+ Till that Bellona's bridegroom, lapped in proof,
+ Confronted him with self-comparisons,
+ Point against point, rebellious arm 'gainst arm,
+ Curbing his lavish spirit. And to conclude,
+ The victory fell on us.
+   Great happiness!
+  That now Sweno,
+ The Norways' king, craves composition.
+ Nor would we deign him burial of his men
+ Till he disbursed at Saint Colme's Inch
+ Ten thousand dollars to our general use.
+ 
+ No more that Thane of Cawdor shall deceive
+ Our bosom interest. Go, pronounce his present
+ death,
+ And with his former title greet Macbeth.
+  I'll see it done.
+ 
+ What he hath lost, noble Macbeth hath won.
+Thunder. Enter the three Witches.
+  Where hast thou been, sister?
+  Killing swine.
+  Sister, where thou?
+ 
+ A sailor's wife had chestnuts in her lap
+ And munched and munched and munched. "Give
+ me," quoth I.
+ "Aroint thee, witch," the rump-fed runnion cries.
+FTLN 0071
+FTLN 0072
+FTLN 0073 60
+FTLN 0074
+FTLN 0075
+FTLN 0076
+FTLN 0077
+FTLN 0078 65
+FTLN 0079
+FTLN 0080
+FTLN 0081
+FTLN 0082
+FTLN 0083 70
+FTLN 0084
+FTLN 0085
+FTLN 0086
+FTLN 0087
+FTLN 0088 75
+FTLN 0089
+FTLN 0090
+FTLN 0091
+Scene 3
+FTLN 0092
+FTLN 0093
+FTLN 0094
+FTLN 0095
+FTLN 0096 5
+FTLN 0097
+FTLN 0098 
+15 Macbeth ACT 1. SC. 3
+SECOND WITCH
+FIRST WITCH
+THIRD WITCH
+FIRST WITCH
+SECOND WITCH
+FIRST WITCH
+Drum within.
+THIRD WITCH
+ALL
+ Her husband's to Aleppo gone, master o' th' Tiger;
+ But in a sieve I'll thither sail,
+ And, like a rat without a tail,
+ I'll do, I'll do, and I'll do.
+ 
+ I'll give thee a wind.
+ 
+ Th' art kind.
+ 
+ And I another.
+ 
+ I myself have all the other,
+ And the very ports they blow;
+ All the quarters that they know
+ I' th' shipman's card.
+ I'll drain him dry as hay.
+ Sleep shall neither night nor day
+ Hang upon his penthouse lid.
+ He shall live a man forbid.
+ Weary sev'nnights, nine times nine,
+ Shall he dwindle, peak, and pine.
+ Though his bark cannot be lost,
+ Yet it shall be tempest-tossed.
+ Look what I have.
+  Show me, show me.
+ 
+ Here I have a pilot's thumb,
+ Wracked as homeward he did come. 
+ 
+ A drum, a drum!
+ Macbeth doth come.
+, dancing in a circle  
+ The Weird Sisters, hand in hand,
+ Posters of the sea and land,
+ Thus do go about, about,
+ Thrice to thine and thrice to mine
+FTLN 0099
+FTLN 0100
+FTLN 0101 10
+FTLN 0102
+FTLN 0103
+FTLN 0104
+FTLN 0105
+FTLN 0106 15
+FTLN 0107
+FTLN 0108
+FTLN 0109
+FTLN 0110
+FTLN 0111 20
+FTLN 0112
+FTLN 0113
+FTLN 0114
+FTLN 0115
+FTLN 0116 25
+FTLN 0117
+FTLN 0118
+FTLN 0119
+FTLN 0120
+FTLN 0121 30
+FTLN 0122
+FTLN 0123
+FTLN 0124
+FTLN 0125
+FTLN 0126 35
+FTLN 0127 
+17 Macbeth ACT 1. SC. 3
+MACBETH
+BANQUO
+MACBETH
+FIRST WITCH
+SECOND WITCH
+THIRD WITCH
+BANQUO
+ And thrice again, to make up nine.
+ Peace, the charm's wound up.
+Enter Macbeth and Banquo.
+ 
+ So foul and fair a day I have not seen.
+ 
+ How far is 't called to Forres? --What are these,
+ So withered, and so wild in their attire,
+ That look not like th' inhabitants o' th' Earth
+ And yet are on 't?--Live you? Or are you aught
+ That man may question? You seem to understand
+ me
+ By each at once her choppy finger laying
+ Upon her skinny lips. You should be women,
+ And yet your beards forbid me to interpret
+ That you are so.
+   Speak if you can. What are you?
+ 
+ All hail, Macbeth! Hail to thee, Thane of Glamis!
+ 
+ All hail, Macbeth! Hail to thee, Thane of Cawdor!
+ 
+ All hail, Macbeth, that shalt be king hereafter!
+ 
+ Good sir, why do you start and seem to fear
+ Things that do sound so fair?--I' th' name of truth,
+ Are you fantastical, or that indeed
+ Which outwardly you show? My noble partner
+ You greet with present grace and great prediction
+ Of noble having and of royal hope,
+ That he seems rapt withal. To me you speak not.
+ If you can look into the seeds of time
+ And say which grain will grow and which will not,
+ Speak, then, to me, who neither beg nor fear
+ Your favors nor your hate.
+FTLN 0128
+FTLN 0129
+FTLN 0130
+FTLN 0131 40
+FTLN 0132
+FTLN 0133
+FTLN 0134
+FTLN 0135
+FTLN 0136 45
+FTLN 0137
+FTLN 0138
+FTLN 0139
+FTLN 0140
+FTLN 0141 50
+FTLN 0142
+FTLN 0143
+FTLN 0144
+FTLN 0145
+FTLN 0146 55
+FTLN 0147
+FTLN 0148
+FTLN 0149
+FTLN 0150
+FTLN 0151 60
+FTLN 0152
+FTLN 0153
+FTLN 0154
+FTLN 0155 
+19 Macbeth ACT 1. SC. 3
+FIRST WITCH
+SECOND WITCH
+THIRD WITCH
+FIRST WITCH
+SECOND WITCH
+THIRD WITCH
+FIRST WITCH
+MACBETH
+Witches vanish.
+BANQUO
+MACBETH
+BANQUO
+MACBETH
+BANQUO
+  Hail!
+  Hail!
+  Hail!
+ 
+ Lesser than Macbeth and greater.
+ 
+ Not so happy, yet much happier.
+ 
+ Thou shalt get kings, though thou be none.
+ So all hail, Macbeth and Banquo!
+ 
+ Banquo and Macbeth, all hail!
+ 
+ Stay, you imperfect speakers. Tell me more.
+ By Sinel's death I know I am Thane of Glamis.
+ But how of Cawdor? The Thane of Cawdor lives
+ A prosperous gentleman, and to be king
+ Stands not within the prospect of belief,
+ No more than to be Cawdor. Say from whence
+ You owe this strange intelligence or why
+ Upon this blasted heath you stop our way
+ With such prophetic greeting. Speak, I charge you.
+ 
+ The earth hath bubbles, as the water has,
+ And these are of them. Whither are they vanished?
+ 
+ Into the air, and what seemed corporal melted,
+ As breath into the wind. Would they had stayed!
+ 
+ Were such things here as we do speak about?
+ Or have we eaten on the insane root
+ That takes the reason prisoner?
+ 
+ Your children shall be kings.
+   You shall be king.
+FTLN 0156 65
+FTLN 0157
+FTLN 0158
+FTLN 0159
+FTLN 0160
+FTLN 0161 70
+FTLN 0162
+FTLN 0163
+FTLN 0164
+FTLN 0165
+FTLN 0166 75
+FTLN 0167
+FTLN 0168
+FTLN 0169
+FTLN 0170
+FTLN 0171 80
+FTLN 0172
+FTLN 0173
+FTLN 0174
+FTLN 0175
+FTLN 0176 85
+FTLN 0177
+FTLN 0178
+FTLN 0179
+FTLN 0180
+FTLN 0181 90 
+21 Macbeth ACT 1. SC. 3
+MACBETH
+BANQUO
+ROSS
+ANGUS
+ROSS
+BANQUO
+MACBETH
+ANGUS
+ 
+ And Thane of Cawdor too. Went it not so?
+ 
+ To th' selfsame tune and words.--Who's here?
+Enter Ross and Angus.
+ 
+ The King hath happily received, Macbeth,
+ The news of thy success, and, when he reads
+ Thy personal venture in the rebels' fight,
+ His wonders and his praises do contend
+ Which should be thine or his. Silenced with that,
+ In viewing o'er the rest o' th' selfsame day
+ He finds thee in the stout Norweyan ranks,
+ Nothing afeard of what thyself didst make,
+ Strange images of death. As thick as tale
+ Came  post with post, and every one did bear
+ Thy praises in his kingdom's great defense,
+ And poured them down before him.
+   We are sent
+ To give thee from our royal master thanks,
+ Only to herald thee into his sight,
+ Not pay thee.
+ 
+ And for an earnest of a greater honor,
+ He bade me, from him, call thee Thane of Cawdor,
+ In which addition, hail, most worthy thane,
+ For it is thine.
+   What, can the devil speak true?
+ 
+ The Thane of Cawdor lives. Why do you dress me
+ In borrowed robes?
+   Who was the Thane lives yet,
+ But under heavy judgment bears that life
+ Which he deserves to lose. Whether he was
+ combined
+FTLN 0182
+FTLN 0183
+FTLN 0184
+FTLN 0185
+FTLN 0186 95
+FTLN 0187
+FTLN 0188
+FTLN 0189
+FTLN 0190
+FTLN 0191 100
+FTLN 0192
+FTLN 0193
+FTLN 0194
+FTLN 0195
+FTLN 0196 105
+FTLN 0197
+FTLN 0198
+FTLN 0199
+FTLN 0200
+FTLN 0201 110
+FTLN 0202
+FTLN 0203
+FTLN 0204
+FTLN 0205
+FTLN 0206 115
+FTLN 0207
+FTLN 0208
+FTLN 0209
+FTLN 0210 
+23 Macbeth ACT 1. SC. 3
+MACBETH
+BANQUO
+They step aside.
+MACBETH
+ With those of Norway, or did line the rebel
+ With hidden help and vantage, or that with both
+ He labored in his country's wrack, I know not;
+ But treasons capital, confessed and proved,
+ Have overthrown him.
+, aside    Glamis and Thane of Cawdor!
+ The greatest is behind.  To Ross and Angus.  Thanks
+ for your pains.
+  Aside to Banquo.  Do you not hope your children
+ shall be kings,
+ When those that gave the Thane of Cawdor to me
+ Promised no less to them?
+   That, trusted home,
+ Might yet enkindle you unto the crown,
+ Besides the Thane of Cawdor. But 'tis strange.
+ And oftentimes, to win us to our harm,
+ The instruments of darkness tell us truths,
+ Win us with honest trifles, to betray 's
+ In deepest consequence.--
+ Cousins, a word, I pray you. 
+, aside    Two truths are told
+ As happy prologues to the swelling act
+ Of the imperial theme.--I thank you, gentlemen.
+  Aside.  This supernatural soliciting
+ Cannot be ill, cannot be good. If ill,
+ Why hath it given me earnest of success
+ Commencing in a truth? I am Thane of Cawdor.
+ If good, why do I yield to that suggestion
+ Whose horrid image doth unfix my hair
+ And make my seated heart knock at my ribs
+ Against the use of nature? Present fears
+ Are less than horrible imaginings.
+ My thought, whose murder yet is but fantastical,
+ Shakes so my single state of man
+ That function is smothered in surmise,
+ And nothing is but what is not.
+FTLN 0211 120
+FTLN 0212
+FTLN 0213
+FTLN 0214
+FTLN 0215
+FTLN 0216 125
+FTLN 0217
+FTLN 0218
+FTLN 0219
+FTLN 0220
+FTLN 0221 130
+FTLN 0222
+FTLN 0223
+FTLN 0224
+FTLN 0225
+FTLN 0226 135
+FTLN 0227
+FTLN 0228
+FTLN 0229
+FTLN 0230
+FTLN 0231 140
+FTLN 0232
+FTLN 0233
+FTLN 0234
+FTLN 0235
+FTLN 0236 145
+FTLN 0237
+FTLN 0238
+FTLN 0239
+FTLN 0240
+FTLN 0241 150
+FTLN 0242
+FTLN 0243
+FTLN 0244
+FTLN 0245
+FTLN 0246 155 
+25 Macbeth ACT 1. SC. 4
+BANQUO
+MACBETH
+BANQUO
+MACBETH
+BANQUO
+MACBETH
+BANQUO
+MACBETH
+They exit.
+DUNCAN
+MALCOLM
+  Look how our partner's rapt.
+, aside  
+ If chance will have me king, why, chance may
+ crown me
+ Without my stir.
+   New honors come upon him,
+ Like our strange garments, cleave not to their mold
+ But with the aid of use.
+, aside    Come what come may,
+ Time and the hour runs through the roughest day.
+ 
+ Worthy Macbeth, we stay upon your leisure.
+ 
+ Give me your favor. My dull brain was wrought
+ With things forgotten. Kind gentlemen, your pains
+ Are registered where every day I turn
+ The leaf to read them. Let us toward the King.
+  Aside to Banquo.  Think upon what hath chanced,
+ and at more time,
+ The interim having weighed it, let us speak
+ Our free hearts each to other.
+  Very gladly.
+  Till then, enough.--Come, friends.
+Flourish. Enter King Duncan,  Lennox, Malcolm,
+Donalbain, and Attendants.
+ 
+ Is execution done on Cawdor? Are  not
+ Those in commission yet returned?
+   My liege,
+ They are not yet come back. But I have spoke
+ With one that saw him die, who did report
+FTLN 0247
+FTLN 0248
+FTLN 0249
+FTLN 0250
+FTLN 0251 160
+FTLN 0252
+FTLN 0253
+FTLN 0254
+FTLN 0255
+FTLN 0256 165
+FTLN 0257
+FTLN 0258
+FTLN 0259
+FTLN 0260
+FTLN 0261 170
+FTLN 0262
+FTLN 0263
+FTLN 0264
+FTLN 0265
+FTLN 0266 175
+Scene 4
+FTLN 0267
+FTLN 0268
+FTLN 0269
+FTLN 0270
+FTLN 0271 5 
+27 Macbeth ACT 1. SC. 4
+DUNCAN
+MACBETH
+DUNCAN
+BANQUO
+ That very frankly he confessed his treasons,
+ Implored your Highness' pardon, and set forth
+ A deep repentance. Nothing in his life
+ Became him like the leaving it. He died
+ As one that had been studied in his death
+ To throw away the dearest thing he owed
+ As 'twere a careless trifle.
+   There's no art
+ To find the mind's construction in the face.
+ He was a gentleman on whom I built
+ An absolute trust.
+Enter Macbeth, Banquo, Ross, and Angus.
+ O worthiest cousin,
+ The sin of my ingratitude even now
+ Was heavy on me. Thou art so far before
+ That swiftest wing of recompense is slow
+ To overtake thee. Would thou hadst less deserved,
+ That the proportion both of thanks and payment
+ Might have been mine! Only I have left to say,
+ More is thy due than more than all can pay.
+ 
+ The service and the loyalty I owe
+ In doing it pays itself. Your Highness' part
+ Is to receive our duties, and our duties
+ Are to your throne and state children and servants,
+ Which do but what they should by doing everything
+ Safe toward your love and honor.
+   Welcome hither.
+ I have begun to plant thee and will labor
+ To make thee full of growing.--Noble Banquo,
+ That hast no less deserved nor must be known
+ No less to have done so, let me enfold thee
+ And hold thee to my heart.
+   There, if I grow,
+ The harvest is your own.
+FTLN 0272
+FTLN 0273
+FTLN 0274
+FTLN 0275
+FTLN 0276 10
+FTLN 0277
+FTLN 0278
+FTLN 0279
+FTLN 0280
+FTLN 0281 15
+FTLN 0282
+FTLN 0283
+FTLN 0284
+FTLN 0285
+FTLN 0286 20
+FTLN 0287
+FTLN 0288
+FTLN 0289
+FTLN 0290
+FTLN 0291 25
+FTLN 0292
+FTLN 0293
+FTLN 0294
+FTLN 0295
+FTLN 0296 30
+FTLN 0297
+FTLN 0298
+FTLN 0299
+FTLN 0300
+FTLN 0301 35
+FTLN 0302
+FTLN 0303
+FTLN 0304 
+29 Macbeth ACT 1. SC. 4
+DUNCAN
+MACBETH
+DUNCAN
+MACBETH
+He exits.
+DUNCAN
+Flourish. They exit.
+   My plenteous joys,
+ Wanton in fullness, seek to hide themselves
+ In drops of sorrow.--Sons, kinsmen, thanes,
+ And you whose places are the nearest, know
+ We will establish our estate upon
+ Our eldest, Malcolm, whom we name hereafter
+ The Prince of Cumberland; which honor must
+ Not unaccompanied invest him only,
+ But signs of nobleness, like stars, shall shine
+ On all deservers.--From hence to Inverness
+ And bind us further to you.
+ 
+ The rest is labor which is not used for you.
+ I'll be myself the harbinger and make joyful
+ The hearing of my wife with your approach.
+ So humbly take my leave.
+   My worthy Cawdor.
+, aside  
+ The Prince of Cumberland! That is a step
+ On which I must fall down or else o'erleap,
+ For in my way it lies. Stars, hide your fires;
+ Let not light see my black and deep desires.
+ The eye wink at the hand, yet let that be
+ Which the eye fears, when it is done, to see.
+ 
+ True, worthy Banquo. He is full so valiant,
+ And in his commendations I am fed:
+ It is a banquet to me.--Let's after him,
+ Whose care is gone before to bid us welcome.
+ It is a peerless kinsman.
+FTLN 0305
+FTLN 0306 40
+FTLN 0307
+FTLN 0308
+FTLN 0309
+FTLN 0310
+FTLN 0311 45
+FTLN 0312
+FTLN 0313
+FTLN 0314
+FTLN 0315
+FTLN 0316 50
+FTLN 0317
+FTLN 0318
+FTLN 0319
+FTLN 0320
+FTLN 0321 55
+FTLN 0322
+FTLN 0323
+FTLN 0324
+FTLN 0325
+FTLN 0326 60
+FTLN 0327
+FTLN 0328
+FTLN 0329
+FTLN 0330
+FTLN 0331 65 
+31 Macbeth ACT 1. SC. 5
+LADY MACBETH
+Enter Macbeth's Wife, alone, with a letter.
+, reading the letter   They met me in the
+ day of success, and I have learned by the perfect'st
+ report they have more in them than mortal knowledge.
+ When I burned in desire to question them further, they
+ made themselves air, into which they vanished.
+ Whiles I stood rapt in the wonder of it came missives
+ from the King, who all-hailed me "Thane of Cawdor,"
+ by which title, before, these Weird Sisters saluted me
+ and referred me to the coming on of time with "Hail,
+ king that shalt be." This have I thought good to deliver
+ thee, my dearest partner of greatness, that thou
+ might'st not lose the dues of rejoicing by being ignorant
+ of what greatness is promised thee. Lay it to thy
+ heart, and farewell.
+ Glamis thou art, and Cawdor, and shalt be
+ What thou art promised. Yet do I fear thy nature;
+ It is too full o' th' milk of human kindness
+ To catch the nearest way. Thou wouldst be great,
+ Art not without ambition, but without
+ The illness should attend it. What thou wouldst
+ highly,
+ That wouldst thou holily; wouldst not play false
+ And yet wouldst wrongly win. Thou 'dst have, great
+ Glamis,
+ That which cries "Thus thou must do," if thou have
+ it,
+ And that which rather thou dost fear to do,
+ Than wishest should be undone. Hie thee hither,
+ That I may pour my spirits in thine ear
+ And chastise with the valor of my tongue
+ All that impedes thee from the golden round,
+ Which fate and metaphysical aid doth seem
+ To have thee crowned withal.
+Scene 5
+FTLN 0332
+FTLN 0333
+FTLN 0334
+FTLN 0335
+FTLN 0336 5
+FTLN 0337
+FTLN 0338
+FTLN 0339
+FTLN 0340
+FTLN 0341 10
+FTLN 0342
+FTLN 0343
+FTLN 0344
+FTLN 0345
+FTLN 0346 15
+FTLN 0347
+FTLN 0348
+FTLN 0349
+FTLN 0350
+FTLN 0351 20
+FTLN 0352
+FTLN 0353
+FTLN 0354
+FTLN 0355
+FTLN 0356 25
+FTLN 0357
+FTLN 0358
+FTLN 0359
+FTLN 0360
+FTLN 0361 30
+FTLN 0362
+FTLN 0363
+FTLN 0364 
+33 Macbeth ACT 1. SC. 5
+MESSENGER
+LADY MACBETH
+MESSENGER
+LADY MACBETH
+Messenger exits.
+Enter Messenger.
+ What is your tidings?
+ 
+ The King comes here tonight.
+   Thou 'rt mad to say it.
+ Is not thy master with him, who, were 't so,
+ Would have informed for preparation?
+ 
+ So please you, it is true. Our thane is coming.
+ One of my fellows had the speed of him,
+ Who, almost dead for breath, had scarcely more
+ Than would make up his message.
+   Give him tending.
+ He brings great news. 
+ The raven himself is hoarse
+ That croaks the fatal entrance of Duncan
+ Under my battlements. Come, you spirits
+ That tend on mortal thoughts, unsex me here,
+ And fill me from the crown to the toe top-full
+ Of direst cruelty. Make thick my blood.
+ Stop up th' access and passage to remorse,
+ That no compunctious visitings of nature
+ Shake my fell purpose, nor keep peace between
+ Th' effect and it. Come to my woman's breasts
+ And take my milk for gall, you murd'ring ministers,
+ Wherever in your sightless substances
+ You wait on nature's mischief. Come, thick night,
+ And pall thee in the dunnest smoke of hell,
+ That my keen knife see not the wound it makes,
+ Nor heaven peep through the blanket of the dark
+ To cry "Hold, hold!"
+Enter Macbeth.
+ Great Glamis, worthy Cawdor,
+ Greater than both by the all-hail hereafter!
+FTLN 0365
+FTLN 0366 35
+FTLN 0367
+FTLN 0368
+FTLN 0369
+FTLN 0370
+FTLN 0371 40
+FTLN 0372
+FTLN 0373
+FTLN 0374
+FTLN 0375
+FTLN 0376 45
+FTLN 0377
+FTLN 0378
+FTLN 0379
+FTLN 0380
+FTLN 0381 50
+FTLN 0382
+FTLN 0383
+FTLN 0384
+FTLN 0385
+FTLN 0386 55
+FTLN 0387
+FTLN 0388
+FTLN 0389
+FTLN 0390
+FTLN 0391 60
+FTLN 0392
+FTLN 0393
+FTLN 0394 
+35 Macbeth ACT 1. SC. 6
+MACBETH
+LADY MACBETH
+MACBETH
+LADY MACBETH
+MACBETH
+LADY MACBETH
+They exit.
+DUNCAN
+ Thy letters have transported me beyond
+ This ignorant present, and I feel now
+ The future in the instant.
+   My dearest love,
+ Duncan comes here tonight.
+   And when goes hence?
+ 
+ Tomorrow, as he purposes.
+   O, never
+ Shall sun that morrow see!
+ Your face, my thane, is as a book where men
+ May read strange matters. To beguile the time,
+ Look like the time. Bear welcome in your eye,
+ Your hand, your tongue. Look like th' innocent
+ flower,
+ But be the serpent under 't. He that's coming
+ Must be provided for; and you shall put
+ This night's great business into my dispatch,
+ Which shall to all our nights and days to come
+ Give solely sovereign sway and masterdom.
+ 
+ We will speak further.
+   Only look up clear.
+ To alter favor ever is to fear.
+ Leave all the rest to me.
+Hautboys and Torches. Enter King Duncan,  Malcolm,
+Donalbain, Banquo, Lennox, Macduff, Ross, Angus, and
+Attendants.
+ 
+ This castle hath a pleasant seat. The air
+ Nimbly and sweetly recommends itself
+ Unto our gentle senses.
+FTLN 0395
+FTLN 0396 65
+FTLN 0397
+FTLN 0398
+FTLN 0399
+FTLN 0400
+FTLN 0401 70
+FTLN 0402
+FTLN 0403
+FTLN 0404
+FTLN 0405
+FTLN 0406 75
+FTLN 0407
+FTLN 0408
+FTLN 0409
+FTLN 0410
+FTLN 0411 80
+FTLN 0412
+FTLN 0413
+FTLN 0414
+FTLN 0415
+FTLN 0416 85
+FTLN 0417
+Scene 6
+FTLN 0418
+FTLN 0419
+FTLN 0420 
+37 Macbeth ACT 1. SC. 6
+BANQUO
+DUNCAN
+LADY MACBETH
+DUNCAN
+LADY MACBETH
+DUNCAN
+   This guest of summer,
+ The temple-haunting martlet,  does approve,
+ By his loved mansionry,  that the heaven's breath
+ Smells wooingly here. No jutty, frieze,
+ Buttress, nor coign of vantage, but this bird
+ Hath made his pendant bed and procreant cradle.
+ Where they most  breed and haunt, I have
+ observed,
+ The air is delicate.
+Enter Lady Macbeth.
+  See, see our honored hostess!--
+ The love that follows us sometime is our trouble,
+ Which still we thank as love. Herein I teach you
+ How you shall bid God 'ild us for your pains
+ And thank us for your trouble.
+   All our service,
+ In every point twice done and then done double,
+ Were poor and single business to contend
+ Against those honors deep and broad wherewith
+ Your Majesty loads our house. For those of old,
+ And the late dignities heaped up to them,
+ We rest your hermits.
+   Where's the Thane of Cawdor?
+ We coursed him at the heels and had a purpose
+ To be his purveyor; but he rides well,
+ And his great love, sharp as his spur, hath helped
+ him
+ To his home before us. Fair and noble hostess,
+ We are your guest tonight.
+   Your servants ever
+ Have theirs, themselves, and what is theirs in compt
+ To make their audit at your Highness' pleasure,
+ Still to return your own.
+   Give me your hand.
+FTLN 0421
+FTLN 0422 5
+FTLN 0423
+FTLN 0424
+FTLN 0425
+FTLN 0426
+FTLN 0427 10
+FTLN 0428
+FTLN 0429
+FTLN 0430
+FTLN 0431
+FTLN 0432 15
+FTLN 0433
+FTLN 0434
+FTLN 0435
+FTLN 0436
+FTLN 0437 20
+FTLN 0438
+FTLN 0439
+FTLN 0440
+FTLN 0441
+FTLN 0442 25
+FTLN 0443
+FTLN 0444
+FTLN 0445
+FTLN 0446
+FTLN 0447 30
+FTLN 0448
+FTLN 0449
+FTLN 0450
+FTLN 0451
+FTLN 0452 35
+FTLN 0453 
+39 Macbeth ACT 1. SC. 7
+Taking her hand.
+They exit.
+MACBETH
+ Conduct me to mine host. We love him highly
+ And shall continue our graces towards him.
+ By your leave, hostess.
+Hautboys. Torches. Enter a Sewer and divers Servants
+with dishes and service over the stage. Then enter
+Macbeth.
+ 
+ If it were done when 'tis done, then 'twere well
+ It were done quickly. If th' assassination
+ Could trammel up the consequence and catch
+ With his surcease success, that but this blow
+ Might be the be-all and the end-all here,
+ But here, upon this bank and shoal  of time,
+ We'd jump the life to come. But in these cases
+ We still have judgment here, that we but teach
+ Bloody instructions, which, being taught, return
+ To plague th' inventor. This even-handed justice
+ Commends th' ingredience of our poisoned chalice
+ To our own lips. He's here in double trust:
+ First, as I am his kinsman and his subject,
+ Strong both against the deed; then, as his host,
+ Who should against his murderer shut the door,
+ Not bear the knife myself. Besides, this Duncan
+ Hath borne his faculties so meek, hath been
+ So clear in his great office, that his virtues
+ Will plead like angels, trumpet-tongued, against
+ The deep damnation of his taking-off;
+ And pity, like a naked newborn babe
+ Striding the blast, or heaven's cherubin horsed
+FTLN 0454
+FTLN 0455
+FTLN 0456
+Scene 7
+FTLN 0457
+FTLN 0458
+FTLN 0459
+FTLN 0460
+FTLN 0461 5
+FTLN 0462
+FTLN 0463
+FTLN 0464
+FTLN 0465
+FTLN 0466 10
+FTLN 0467
+FTLN 0468
+FTLN 0469
+FTLN 0470
+FTLN 0471 15
+FTLN 0472
+FTLN 0473
+FTLN 0474
+FTLN 0475
+FTLN 0476 20
+FTLN 0477
+FTLN 0478 
+41 Macbeth ACT 1. SC. 7
+LADY MACBETH
+MACBETH
+LADY MACBETH
+MACBETH
+LADY MACBETH
+MACBETH
+ Upon the sightless couriers of the air,
+ Shall blow the horrid deed in every eye,
+ That tears shall drown the wind. I have no spur
+ To prick the sides of my intent, but only
+ Vaulting ambition, which o'erleaps itself
+ And falls on th' other--
+Enter Lady Macbeth.
+ How now, what news?
+ 
+ He has almost supped. Why have you left the
+ chamber?
+ 
+ Hath he asked for me?
+   Know you not he has?
+ 
+ We will proceed no further in this business.
+ He hath honored me of late, and I have bought
+ Golden opinions from all sorts of people,
+ Which would be worn now in their newest gloss,
+ Not cast aside so soon.
+   Was the hope drunk
+ Wherein you dressed yourself? Hath it slept since?
+ And wakes it now, to look so green and pale
+ At what it did so freely? From this time
+ Such I account thy love. Art thou afeard
+ To be the same in thine own act and valor
+ As thou art in desire? Wouldst thou have that
+ Which thou esteem'st the ornament of life
+ And live a coward in thine own esteem,
+ Letting "I dare not" wait upon "I would,"
+ Like the poor cat i' th' adage?
+   Prithee, peace.
+ I dare do all that may become a man.
+ Who dares do  more is none.
+FTLN 0479
+FTLN 0480
+FTLN 0481 25
+FTLN 0482
+FTLN 0483
+FTLN 0484
+FTLN 0485
+FTLN 0486 30
+FTLN 0487
+FTLN 0488
+FTLN 0489
+FTLN 0490
+FTLN 0491 35
+FTLN 0492
+FTLN 0493
+FTLN 0494
+FTLN 0495
+FTLN 0496 40
+FTLN 0497
+FTLN 0498
+FTLN 0499
+FTLN 0500
+FTLN 0501 45
+FTLN 0502
+FTLN 0503
+FTLN 0504
+FTLN 0505
+FTLN 0506 50
+FTLN 0507
+FTLN 0508
+ 
+43 Macbeth ACT 1. SC. 7
+LADY MACBETH
+MACBETH
+LADY MACBETH
+MACBETH
+   What beast was 't,
+ then,
+ That made you break this enterprise to me?
+ When you durst do it, then you were a man;
+ And to be more than what you were, you would
+ Be so much more the man. Nor time nor place
+ Did then adhere, and yet you would make both.
+ They have made themselves, and that their fitness
+ now
+ Does unmake you. I have given suck, and know
+ How tender 'tis to love the babe that milks me.
+ I would, while it was smiling in my face,
+ Have plucked my nipple from his boneless gums
+ And dashed the brains out, had I so sworn as you
+ Have done to this.
+   If we should fail--
+   We fail?
+ But screw your courage to the sticking place
+ And we'll not fail. When Duncan is asleep
+ (Whereto the rather shall his day's hard journey
+ Soundly invite him), his two chamberlains
+ Will I with wine and wassail so convince
+ That memory, the warder of the brain,
+ Shall be a fume, and the receipt of reason
+ A limbeck only. When in swinish sleep
+ Their drenched natures lies as in a death,
+ What cannot you and I perform upon
+ Th' unguarded Duncan? What not put upon
+ His spongy officers, who shall bear the guilt
+ Of our great quell?
+   Bring forth men-children only,
+ For thy undaunted mettle should compose
+ Nothing but males. Will it not be received,
+ When we have marked with blood those sleepy two
+ Of his own chamber and used their very daggers,
+ That they have done 't?
+FTLN 0509
+FTLN 0510
+FTLN 0511 55
+FTLN 0512
+FTLN 0513
+FTLN 0514
+FTLN 0515
+FTLN 0516 60
+FTLN 0517
+FTLN 0518
+FTLN 0519
+FTLN 0520
+FTLN 0521 65
+FTLN 0522
+FTLN 0523
+FTLN 0524
+FTLN 0525
+FTLN 0526 70
+FTLN 0527
+FTLN 0528
+FTLN 0529
+FTLN 0530
+FTLN 0531 75
+FTLN 0532
+FTLN 0533
+FTLN 0534
+FTLN 0535
+FTLN 0536 80
+FTLN 0537
+FTLN 0538
+FTLN 0539
+FTLN 0540
+FTLN 0541 85
+FTLN 0542
+FTLN 0543
+FTLN 0544 
+45 Macbeth ACT 1. SC. 7
+LADY MACBETH
+MACBETH
+They exit.
+   Who dares receive it other,
+ As we shall make our griefs and clamor roar
+ Upon his death?
+   I am settled and bend up
+ Each corporal agent to this terrible feat.
+ Away, and mock the time with fairest show.
+ False face must hide what the false heart doth
+ know.
+FTLN 0545
+FTLN 0546 90
+FTLN 0547
+FTLN 0548
+FTLN 0549
+FTLN 0550
+FTLN 0551 95
+FTLN 0552 
+BANQUO
+FLEANCE
+BANQUO
+FLEANCE
+BANQUO
+He gives his sword to Fleance.
+MACBETH
+BANQUO
+Enter Banquo, and Fleance with a torch before him.
+  How goes the night, boy?
+ 
+ The moon is down. I have not heard the clock.
+  And she goes down at twelve.
+  I take 't 'tis later, sir.
+ 
+ Hold, take my sword. 
+ There's husbandry in heaven;
+ Their candles are all out. Take thee that too.
+ A heavy summons lies like lead upon me,
+ And yet I would not sleep. Merciful powers,
+ Restrain in me the cursed thoughts that nature
+ Gives way to in repose.
+Enter Macbeth, and a Servant with a torch.
+ Give me my sword.--Who's
+ there?
+  A friend.
+ 
+ What, sir, not yet at rest? The King's abed.
+ He hath been in unusual pleasure, and
+ Sent forth great largess to your offices.
+ This diamond he greets your wife withal,
+49
+ACT 2
+Scene 1
+FTLN 0553
+FTLN 0554
+FTLN 0555
+FTLN 0556
+FTLN 0557 5
+FTLN 0558
+FTLN 0559
+FTLN 0560
+FTLN 0561
+FTLN 0562 10
+FTLN 0563
+FTLN 0564
+FTLN 0565
+FTLN 0566
+FTLN 0567 15
+FTLN 0568
+FTLN 0569
+FTLN 0570 
+51 Macbeth ACT 2. SC. 1
+He gives Macbeth a jewel.
+MACBETH
+BANQUO
+MACBETH
+BANQUO
+MACBETH
+BANQUO
+MACBETH
+BANQUO
+Banquo and Fleance  exit.
+MACBETH
+Servant  exits.
+ By the name of most kind hostess, and shut up
+ In measureless content.
+   Being unprepared,
+ Our will became the servant to defect,
+ Which else should free have wrought.
+  All's well.
+ I dreamt last night of the three Weird Sisters.
+ To you they have showed some truth.
+   I think not of
+ them.
+ Yet, when we can entreat an hour to serve,
+ We would spend it in some words upon that
+ business,
+ If you would grant the time.
+   At your kind'st leisure.
+ 
+ If you shall cleave to my consent, when 'tis,
+ It shall make honor for you.
+   So I lose none
+ In seeking to augment it, but still keep
+ My bosom franchised and allegiance clear,
+ I shall be counseled.
+   Good repose the while.
+  Thanks, sir. The like to you.
+ 
+ Go bid thy mistress, when my drink is ready,
+ She strike upon the bell. Get thee to bed.
+ Is this a dagger which I see before me,
+ The handle toward my hand? Come, let me clutch
+ thee.
+ I have thee not, and yet I see thee still.
+ Art thou not, fatal vision, sensible
+ To feeling as to sight? Or art thou but
+FTLN 0571
+FTLN 0572 20
+FTLN 0573
+FTLN 0574
+FTLN 0575
+FTLN 0576
+FTLN 0577 25
+FTLN 0578
+FTLN 0579
+FTLN 0580
+FTLN 0581
+FTLN 0582 30
+FTLN 0583
+FTLN 0584
+FTLN 0585
+FTLN 0586
+FTLN 0587 35
+FTLN 0588
+FTLN 0589
+FTLN 0590
+FTLN 0591
+FTLN 0592 40
+FTLN 0593
+FTLN 0594
+FTLN 0595
+FTLN 0596
+FTLN 0597 45
+FTLN 0598
+FTLN 0599
+FTLN 0600
+FTLN 0601 
+53 Macbeth ACT 2. SC. 1
+He draws his dagger.
+A bell rings.
+He exits.
+ A dagger of the mind, a false creation
+ Proceeding from the heat-oppressed brain?
+ I see thee yet, in form as palpable
+ As this which now I draw. 
+ Thou marshal'st me the way that I was going,
+ And such an instrument I was to use.
+ Mine eyes are made the fools o' th' other senses
+ Or else worth all the rest. I see thee still,
+ And, on thy blade and dudgeon, gouts of blood,
+ Which was not so before. There's no such thing.
+ It is the bloody business which informs
+ Thus to mine eyes. Now o'er the one-half world
+ Nature seems dead, and wicked dreams abuse
+ The curtained sleep. Witchcraft celebrates
+ Pale Hecate's off'rings, and withered murder,
+ Alarumed by his sentinel, the wolf,
+ Whose howl's his watch, thus with his stealthy pace,
+ With Tarquin's ravishing strides,  towards his
+ design
+ Moves like a ghost. Thou sure  and firm-set earth,
+ Hear not my steps, which way they  walk, for fear
+ Thy very stones prate of my whereabouts
+ And take the present horror from the time,
+ Which now suits with it. Whiles I threat, he lives.
+ Words to the heat of deeds too cold breath gives.
+ I go, and it is done. The bell invites me.
+ Hear it not, Duncan, for it is a knell
+ That summons thee to heaven or to hell.
+FTLN 0602 50
+FTLN 0603
+FTLN 0604
+FTLN 0605
+FTLN 0606
+FTLN 0607 55
+FTLN 0608
+FTLN 0609
+FTLN 0610
+FTLN 0611
+FTLN 0612 60
+FTLN 0613
+FTLN 0614
+FTLN 0615
+FTLN 0616
+FTLN 0617 65
+FTLN 0618
+FTLN 0619
+FTLN 0620
+FTLN 0621
+FTLN 0622 70
+FTLN 0623
+FTLN 0624
+FTLN 0625
+FTLN 0626
+FTLN 0627 75
+FTLN 0628
+FTLN 0629 
+55 Macbeth ACT 2. SC. 2
+LADY MACBETH
+MACBETH
+LADY MACBETH
+MACBETH
+LADY MACBETH
+MACBETH
+LADY MACBETH
+MACBETH
+LADY MACBETH
+MACBETH
+LADY MACBETH
+Enter Lady Macbeth.
+ 
+ That which hath made them drunk hath made me
+ bold.
+ What hath quenched them hath given me fire.
+ Hark!--Peace.
+ It was the owl that shrieked, the fatal bellman,
+ Which gives the stern'st good-night. He is about it.
+ The doors are open, and the surfeited grooms
+ Do mock their charge with snores. I have drugged
+ their possets,
+ That death and nature do contend about them
+ Whether they live or die.
+, within    Who's there? what, ho!
+ 
+ Alack, I am afraid they have awaked,
+ And 'tis not done. Th' attempt and not the deed
+ Confounds us. Hark!--I laid their daggers ready;
+ He could not miss 'em. Had he not resembled
+ My father as he slept, I had done 't.
+Enter Macbeth with bloody daggers.
+ My husband?
+ 
+ I have done the deed. Didst thou not hear a noise?
+ 
+ I heard the owl scream and the crickets cry.
+ Did not you speak?
+   When?
+   Now.
+   As I descended?
+  Ay.
+  Hark!--Who lies i' th' second chamber?
+  Donalbain.
+Scene 2
+FTLN 0630
+FTLN 0631
+FTLN 0632
+FTLN 0633
+FTLN 0634 5
+FTLN 0635
+FTLN 0636
+FTLN 0637
+FTLN 0638
+FTLN 0639 10
+FTLN 0640
+FTLN 0641
+FTLN 0642
+FTLN 0643
+FTLN 0644 15
+FTLN 0645
+FTLN 0646
+FTLN 0647
+FTLN 0648
+FTLN 0649 20
+FTLN 0650
+FTLN 0651
+FTLN 0652
+FTLN 0653
+FTLN 0654 25
+FTLN 0655
+FTLN 0656 
+57 Macbeth ACT 2. SC. 2
+MACBETH
+LADY MACBETH
+MACBETH
+LADY MACBETH
+MACBETH
+LADY MACBETH
+MACBETH
+LADY MACBETH
+MACBETH
+LADY MACBETH
+MACBETH
+  This is a sorry sight.
+ 
+ A foolish thought, to say a sorry sight.
+ 
+ There's one did laugh in 's sleep, and one cried
+ "Murder!"
+ That they did wake each other. I stood and heard
+ them.
+ But they did say their prayers and addressed them
+ Again to sleep.
+   There are two lodged together.
+ 
+ One cried "God bless us" and "Amen" the other,
+ As they had seen me with these hangman's hands,
+ List'ning their fear. I could not say "Amen"
+ When they did say "God bless us."
+  Consider it not so deeply.
+ 
+ But wherefore could not I pronounce "Amen"?
+ I had most need of blessing, and "Amen"
+ Stuck in my throat.
+   These deeds must not be thought
+ After these ways; so, it will make us mad.
+ 
+ Methought I heard a voice cry "Sleep no more!
+ Macbeth does murder sleep"--the innocent sleep,
+ Sleep that knits up the raveled sleave of care,
+ The death of each day's life, sore labor's bath,
+ Balm of hurt minds, great nature's second course,
+ Chief nourisher in life's feast.
+   What do you mean?
+ 
+ Still it cried "Sleep no more!" to all the house.
+ "Glamis hath murdered sleep, and therefore
+ Cawdor
+ Shall sleep no more. Macbeth shall sleep no more."
+FTLN 0657
+FTLN 0658
+FTLN 0659 30
+FTLN 0660
+FTLN 0661
+FTLN 0662
+FTLN 0663
+FTLN 0664 35
+FTLN 0665
+FTLN 0666
+FTLN 0667
+FTLN 0668
+FTLN 0669 40
+FTLN 0670
+FTLN 0671
+FTLN 0672
+FTLN 0673
+FTLN 0674 45
+FTLN 0675
+FTLN 0676
+FTLN 0677
+FTLN 0678
+FTLN 0679 50
+FTLN 0680
+FTLN 0681
+FTLN 0682
+FTLN 0683
+FTLN 0684 55
+FTLN 0685
+FTLN 0686 
+59 Macbeth ACT 2. SC. 2
+LADY MACBETH
+MACBETH
+LADY MACBETH
+She exits with the daggers.  Knock within.
+MACBETH
+LADY MACBETH
+Knock.
+Knock.
+ 
+ Who was it that thus cried? Why, worthy thane,
+ You do unbend your noble strength to think
+ So brainsickly of things. Go get some water
+ And wash this filthy witness from your hand.--
+ Why did you bring these daggers from the place?
+ They must lie there. Go, carry them and smear
+ The sleepy grooms with blood.
+   I'll go no more.
+ I am afraid to think what I have done.
+ Look on 't again I dare not.
+   Infirm of purpose!
+ Give me the daggers. The sleeping and the dead
+ Are but as pictures. 'Tis the eye of childhood
+ That fears a painted devil. If he do bleed,
+ I'll gild the faces of the grooms withal,
+ For it must seem their guilt.
+   Whence is that
+ knocking?
+ How is 't with me when every noise appalls me?
+ What hands are here! Ha, they pluck out mine eyes.
+ Will all great Neptune's ocean wash this blood
+ Clean from my hand? No, this my hand will rather
+ The multitudinous seas incarnadine,
+ Making the green one red.
+Enter Lady Macbeth.
+ 
+ My hands are of your color, but I shame
+ To wear a heart so white. 
+ I hear a knocking
+ At the south entry. Retire we to our chamber.
+ A little water clears us of this deed.
+ How easy is it, then! Your constancy
+ Hath left you unattended. 
+FTLN 0687
+FTLN 0688
+FTLN 0689 60
+FTLN 0690
+FTLN 0691
+FTLN 0692
+FTLN 0693
+FTLN 0694 65
+FTLN 0695
+FTLN 0696
+FTLN 0697
+FTLN 0698
+FTLN 0699 70
+FTLN 0700
+FTLN 0701
+FTLN 0702
+FTLN 0703
+FTLN 0704 75
+FTLN 0705
+FTLN 0706
+FTLN 0707
+FTLN 0708
+FTLN 0709 80
+FTLN 0710
+FTLN 0711
+FTLN 0712
+FTLN 0713
+FTLN 0714 85
+FTLN 0715
+FTLN 0716
+FTLN 0717 
+61 Macbeth ACT 2. SC. 3
+MACBETH
+Knock.
+They exit.
+PORTER
+ Hark, more knocking.
+ Get on your nightgown, lest occasion call us
+ And show us to be watchers. Be not lost
+ So poorly in your thoughts.
+ 
+ To know my deed 'twere best not know myself.
+ Wake Duncan with thy knocking. I would thou
+ couldst.
+Knocking within. Enter a Porter.
+  Here's a knocking indeed! If a man were
+ porter of hell gate, he should have old turning the
+ key.  (Knock.) Knock, knock, knock! Who's there, i'
+ th' name of Beelzebub? Here's a farmer that hanged
+ himself on th' expectation of plenty. Come in time!
+ Have napkins enough about you; here you'll sweat
+ for 't.  (Knock.) Knock, knock! Who's there, in th'
+ other devil's name? Faith, here's an equivocator
+ that could swear in both the scales against either
+ scale, who committed treason enough for God's
+ sake yet could not equivocate to heaven. O, come in,
+ equivocator.  (Knock.) Knock, knock, knock! Who's
+ there? Faith, here's an English tailor come hither for
+ stealing out of a French hose. Come in, tailor. Here
+ you may roast your goose.  (Knock.) Knock, knock!
+ Never at quiet.--What are you?--But this place is
+ too cold for hell. I'll devil-porter it no further. I had
+ thought to have let in some of all professions that go
+ the primrose way to th' everlasting bonfire.  (Knock.)
+ Anon, anon!
+The Porter opens the door to  Macduff and Lennox.
+ I pray you, remember the porter.
+FTLN 0718
+FTLN 0719 90
+FTLN 0720
+FTLN 0721
+FTLN 0722
+FTLN 0723
+FTLN 0724 95
+Scene 3
+FTLN 0725
+FTLN 0726
+FTLN 0727
+FTLN 0728
+FTLN 0729 5
+FTLN 0730
+FTLN 0731
+FTLN 0732
+FTLN 0733
+FTLN 0734 10
+FTLN 0735
+FTLN 0736
+FTLN 0737
+FTLN 0738
+FTLN 0739 15
+FTLN 0740
+FTLN 0741
+FTLN 0742
+FTLN 0743
+FTLN 0744 20
+FTLN 0745 
