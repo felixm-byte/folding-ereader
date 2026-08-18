@@ -4,7 +4,7 @@ I am aiming to make a miniature DS-style folding clamshell e-reader, because I t
 
 ![zine with details about project](<docs/zine.png>)
 
-# BOM
+# BOM (also at bom.csv)
 - [1.2Ah/1200mAh LiPo battery with integrated protection circuit (£3.73)](https://www.aliexpress.com/item/1005006849465313.html)
 - [1.54in e-ink display (£5.18)](https://www.aliexpress.com/item/1005006291142235.html)
 - [Seeed Studio Xiao ESP32-C6 (£6)](https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32C6-p-5884.html)
@@ -14,11 +14,11 @@ I am aiming to make a miniature DS-style folding clamshell e-reader, because I t
 - [female 2.54mm through hole pin header (1 row of 8 pins) (£2)](https://www.aliexpress.com/item/1005012299001872.html)
 - [MCP23017-E/SP pin multiplexer](https://www.digikey.co.uk/en/products/detail/microchip-technology/MCP23017-E-SP/894272) - use other MCP23017x-x-SP parts for better availability
 - [JST PH 2.0mm straight pin (used as battery connector)](https://www.aliexpress.com/item/1005008970428474.html) - pretty much all types of these work
-- Passives: 1206 resistors and caps (1x 22uF, 2x 100nF, 10uF, 4.7kΩ, 220kΩ) - just best to buy a box/book with various resistors and capacitors but [here they are](design/production/passives-bom.csv), from JLCPCB. other parts compatible. Purchased from LCSC
+- Passives: 1206 resistors and caps (1x 22uF, 2x 100nF 10uF 4.7kΩ 220kΩ) - just best to buy a box/book with various resistors and capacitors but [here they are](design/production/passives-bom.csv), from JLCPCB. other parts compatible. Purchased from LCSC
 - [8x8mm M3 screws with nuts](https://www.aliexpress.com/item/1005005377559662.html), to hold display and PCB in place.
 - [female-to-female dupont connectors, min 8](https://www.lcsc.com/product-detail/C368924.html)
 Estimated total cost: £25 + PCB
-This is the complete BOM, you can access the BOM for the PCB only [here](kicad/folding-ereader/pcb-bom.csv)
+This is the complete BOM, you can access the BOM for the PCB only [here](kicad/folding-ereader/pcb-bom.csv), useful for getting PCB assembly. 
 ## Parts needed for dual screen
 - another identical screen
 - different 3D printed case

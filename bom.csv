@@ -1,0 +1,18 @@
+Item,Description,Quantity,Price,URL,Notes
+LiPo battery,1.2Ah/1200mAh LiPo battery with integrated protection circuit,1,3.73,https://www.aliexpress.com/item/1005006849465313.html,
+E-ink display,1.54in e-ink display,1,5.18,https://www.aliexpress.com/item/1005006291142235.html,
+XIAO ESP32-C6,Seeed Studio XIAO ESP32-C6,1,6.00,https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32C6-p-5884.html,
+Buttons,8mm height buttons,5,,https://www.aliexpress.com/item/1005004948702743.html,
+PCB,Custom manufactured PCB,1,,,Design files included; custom manufacture
+3D printed case,Custom 3D printed case,1,,,2 parts; custom manufacture
+Female pin header,Female 2.54mm through-hole pin header, 1 row of 8 pins,1,2.00,https://www.aliexpress.com/item/1005012299001872.html,
+MCP23017,MCP23017-E/SP pin multiplexer,1,,https://www.digikey.co.uk/en/products/detail/microchip-technology/MCP23017-E-SP/894272.html,Use other MCP23017x-x-SP parts for better availability
+Battery connector,JST PH 2.0mm straight pin used as battery connector,1,,https://www.aliexpress.com/item/1005008970428474.html,Pretty much all types of these work
+22uF capacitor,1206 capacitor,1,,https://www.lcsc.com/product-detail/C90146.html?spm=wm.gwc.xh.0.cbm___wm.sxq.ssl.gwc&lcsc_vid=RVVZBVNSRgILBlACEwBWBQYEFVYLAQcDQlhYXgFQQFkxVlNeQFFXUldSQFVWUzsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slRVhYUFZWWQkaCgg%3D,Part of passives BOM 
+100nF capacitor,1206 capacitor,2,,https://www.lcsc.com/product-detail/C93194.html?spm=wm.gwc.xh.1.cbm___wm.sxq.ssl.gwc&lcsc_vid=RVVZBVNSRgILBlACEwBWBQYEFVYLAQcDQlhYXgFQQFkxVlNeQFFXUldSQFVWUzsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slRVhYUFZWWQkaCgg%3D,Part of passives BOM; 
+10uF capacitor,1206 capacitor,2,,https://www.lcsc.com/product-detail/C9807.html?spm=wm.gwc.xh.2.cbm___wm.sxq.ssl.gwc&lcsc_vid=RVVZBVNSRgILBlACEwBWBQYEFVYLAQcDQlhYXgFQQFkxVlNeQFFXUldSQFVWUzsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slRVhYUFZWWQkaCgg%3D,Part of passives BOM; 
+4.7kΩ resistor,1206 resistor,2,,https://www.lcsc.com/product-detail/C54921644.html?spm=wm.gwc.xh.4.cbm___wm.sxq.ssl.gwc&lcsc_vid=RVVZBVNSRgILBlACEwBWBQYEFVYLAQcDQlhYXgFQQFkxVlNeQFFXUldSQFVWUzsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slRVhYUFZWWQkaCgg%3D,Part of passives BOM; 
+220kΩ resistor,1206 resistor,2,,https://www.lcsc.com/product-detail/C140037.html?spm=wm.gwc.xh.3.cbm___wm.sxq.ssl.gwc&lcsc_vid=RVVZBVNSRgILBlACEwBWBQYEFVYLAQcDQlhYXgFQQFkxVlNeQFFXUldSQFVWUzsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slRVhYUFZWWQkaCgg%3D,Part of passives BOM; 
+Resistor/capacitor assortment,Various 1206 resistors and capacitors,1,,,Recommended to buy a box/book assortment; other parts compatible
+M3 screws and nuts,8x8mm M3 screws with nuts,1,,https://www.aliexpress.com/item/1005005377559662.html,Used to hold display and PCB in place
+Dupont connectors,Female-to-female Dupont connectors,8,,https://www.lcsc.com/product-detail/C368924.html,Minimum 8 required
