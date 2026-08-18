@@ -2,6 +2,8 @@
 
 I am aiming to make a DS-style folding clamshell e-reader. For the proof of concept it will not fold and will be quite bulky, but this will show that the design works and still be a functional e-reader, to find out for example the battery life and display readability is (does an e-reader this small even work). It's not perfect but will be a working prototype! Currently the PCB has additional room and routes so that you can add extra components and make it dual-screen with the folding design (forwards compatibility?!) but the code isn't finished for that yet.
 
+![zine with details about project](<docs/zine.png>)
+
 # BOM
 - [1.2Ah/1200mAh LiPo battery with integrated protection circuit (£3.73)](https://www.aliexpress.com/item/1005006849465313.html)
 - [1.54in e-ink display (£5.18)](https://www.aliexpress.com/item/1005006291142235.html)
