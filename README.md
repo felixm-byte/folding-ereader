@@ -1,6 +1,6 @@
 # Folding (eventually) e-reader
 
-I am aiming to make a DS-style folding clamshell e-reader. For the proof of concept it will not fold and will be quite bulky, but this will show that the design works and still be a functional e-reader, to find out for example the battery life and display readability is (does an e-reader this small even work). It's not perfect but will be a working prototype! Currently the PCB has additional room and routes so that you can add extra components and make it dual-screen with the folding design (forwards compatibility?!) but the code isn't finished for that yet.
+I am aiming to make a miniature DS-style folding clamshell e-reader, because I think it would be really awesome to constantly have access to my e-books on my keychain, and have a little device doing it that would have very long battery life. For the proof of concept it will not fold and will be quite bulky, but this will show that the design works and still be a functional e-reader, to find out for example the battery life and display readability is (does an e-reader this small even work). It's not perfect but will be a working prototype! Currently the PCB has additional room and routes so that you can add extra components and make it dual-screen with the folding design (forwards compatibility?!) but the code isn't finished for that yet.
 
 ![zine with details about project](<docs/zine.png>)
 
