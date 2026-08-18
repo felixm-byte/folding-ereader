@@ -1,0 +1,25 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"BT1","Battery_Cell","JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical",90.900000,-44.050000,0.000000,top
+"C1","22uF","C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",68.100000,-22.700000,-90.000000,top
+"C2","100nF","C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",70.300000,-19.062500,90.000000,top
+"C3","10uF","C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",72.900000,-19.100000,90.000000,top
+"C4","100nF","C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",87.400000,-38.800000,-90.000000,top
+"C5","10uF","C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",84.600000,-38.800000,-90.000000,top
+"H1","MountingHole","MountingHole_3.2mm_M3",94.800000,-19.200000,0.000000,top
+"H2","MountingHole","MountingHole_3.2mm_M3",94.800000,-55.900000,0.000000,top
+"H3","MountingHole","MountingHole_3.2mm_M3",18.800000,-19.200000,0.000000,top
+"H4","MountingHole","MountingHole_3.2mm_M3",18.800000,-55.900000,0.000000,top
+"J1","Display","PinHeader_1x08_P2.54mm_Vertical",76.100000,-21.000000,0.000000,top
+"J2","Conn_01x08_Socket","Molex_200528-0080_1x08-1MP_P1.00mm_Horizontal",91.400000,-32.300000,90.000000,top
+"J4","Expansion (optional)","PinHeader_1x08_P2.54mm_Vertical",16.200000,-25.820000,0.000000,top
+"R1","220k","R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",57.400000,-37.650000,90.000000,top
+"R2","220k","R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",62.800000,-37.500000,90.000000,top
+"R3","4.7k","R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",43.900000,-24.050000,-90.000000,top
+"R4","4.7k","R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",44.200000,-29.600000,90.000000,top
+"SW1","SW_Push","SW_PUSH_6mm_H9.5mm",27.300000,-53.400000,0.000000,top
+"SW2","SW_Push","SW_PUSH_6mm_H9.5mm",40.400000,-53.400000,0.000000,top
+"SW3","SW_Push","SW_PUSH_6mm_H9.5mm",53.500000,-53.400000,0.000000,top
+"SW4","SW_Push","SW_PUSH_6mm_H9.5mm",66.650000,-53.400000,0.000000,top
+"SW5","SW_Push","SW_PUSH_6mm_H9.5mm",79.700000,-53.500000,0.000000,top
+"U1","XIAO-ESP32-C6-SMD","XIAO-ESP32-C6-SMD",48.143400,-34.118300,0.000000,top
+"U2","MCP23017x-x-SP","DIP-28_W7.62mm",33.880000,-16.480000,0.000000,top
