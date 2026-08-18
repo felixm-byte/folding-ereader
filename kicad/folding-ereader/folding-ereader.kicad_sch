@@ -4634,7 +4634,7 @@
 		)
 		(uuid "4ae240af-d833-46e3-b5e4-db858b3d6083")
 	)
-	(label "CS1"
+	(label "RS0"
 		(at 34.29 81.28 0)
 		(effects
 			(font
@@ -4714,7 +4714,7 @@
 		)
 		(uuid "83806b4c-6ca1-4e64-b6e9-313f8db167b1")
 	)
-	(label "BS1"
+	(label "D{slash}C"
 		(at 34.29 69.85 0)
 		(effects
 			(font
@@ -4754,7 +4754,7 @@
 		)
 		(uuid "a5cfa493-ea30-4a32-904c-8bbe53e4ef53")
 	)
-	(label "D{slash}C"
+	(label "BS1"
 		(at 199.39 55.88 0)
 		(effects
 			(font
@@ -4834,7 +4834,7 @@
 		)
 		(uuid "cd54c065-1a66-49dc-972b-1b36e52a2be2")
 	)
-	(label "RS0"
+	(label "CS1"
 		(at 199.39 50.8 0)
 		(effects
 			(font

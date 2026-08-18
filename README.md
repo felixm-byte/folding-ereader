@@ -1,6 +1,6 @@
 # Folding (eventually) e-reader
 
-I am aiming to make a DS-style folding clamshell e-reader. For the proof of concept it will not fold and will be quite bulky, but this will show that the design works and still be a functional e-reader, to find out for example the battery life and display readability is (does an e-reader this small even work). It's not perfect but will be a working prototype!
+I am aiming to make a DS-style folding clamshell e-reader. For the proof of concept it will not fold and will be quite bulky, but this will show that the design works and still be a functional e-reader, to find out for example the battery life and display readability is (does an e-reader this small even work). It's not perfect but will be a working prototype! Currently the PCB has additional room and routes so that you can add extra components and make it dual-screen with the folding design (forwards compatibility?!) but the code isn't finished for that yet.
 
 # BOM
 - [1.2Ah/1200mAh LiPo battery with integrated protection circuit (£3.73)](https://www.aliexpress.com/item/1005006849465313.html)
@@ -10,8 +10,19 @@ I am aiming to make a DS-style folding clamshell e-reader. For the proof of conc
 - Other PCB parts, multiplexer?
 - PCB (design files included, custom manufacture)
 - 3D printed case (2 parts, custom manufacture)
-Estimated total cost: £16 + PCB
+- [female 2.54mm through hole pin header (1 row of 8 pins) (£2)](https://www.aliexpress.com/item/1005012299001872.html)
+- [MCP23017-E/SP pin multiplexer](https://www.digikey.co.uk/en/products/detail/microchip-technology/MCP23017-E-SP/894272) - use other MCP23017x-x-SP parts for better availability
+- [JST PH 2.0mm straight pin (used as battery connector)](https://www.aliexpress.com/item/1005008970428474.html) - pretty much all types of these work
 
+Estimated total cost: £18 + PCB
+
+## Parts needed for dual screen
+- another identical screen
+- different 3D printed case
+
+- another 1x8 female pin header, included in first order
+![schematic](docs/schematic.png)
+Remove pin multiplexer and expansion pins to make single-display version.
 # Unfinished tasks
 - make new schematic and PCB for proof of concept 
 
